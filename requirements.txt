@@ -1,0 +1,25 @@
+# OCR & Core Libraries
+easyocr
+numpy
+pytesseract
+
+# Spreadsheet Conversion
+pandas
+xlsxwriter
+openpyxl
+
+# Document & Presentation Conversion
+markdownify
+markdown
+playwright
+pypdf
+pdf2docx
+PyMuPDF
+python-pptx
+python-docx
+htmldocx
+beautifulsoup4
+
+# Image Processing
+Pillow
+pillow-heif
